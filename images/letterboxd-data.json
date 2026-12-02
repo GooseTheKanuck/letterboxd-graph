@@ -5,7 +5,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-01T13:36:40.318Z",
+  "generatedAt": "2026-12-02T19:41:22.158Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -17,8 +17,8 @@
     "maxCount": 14
   },
   "stats": {
-    "films": 93,
-    "daysActive": 62,
+    "films": 94,
+    "daysActive": 63,
     "streak": 2
   },
   "monthLabels": [
@@ -8466,10 +8466,17 @@
       "date": "2026-12-01",
       "week": 100,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "The Thing",
+          "year": "1982",
+          "rating": 5,
+          "url": "https://letterboxd.com/goose060/film/the-thing/"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/goose060/diary/films/for/2026/12/01/"
     },
@@ -9858,9 +9865,30 @@
         }
       ],
       "url": "https://letterboxd.com/goose060/diary/films/for/2026/11/25/"
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "The Thing",
+          "year": "1982",
+          "rating": 5,
+          "url": "https://letterboxd.com/goose060/film/the-thing/"
+        }
+      ],
+      "url": "https://letterboxd.com/goose060/diary/films/for/2026/12/01/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-01",
+      "title": "The Thing",
+      "year": "1982",
+      "rating": 5,
+      "url": "https://letterboxd.com/goose060/film/the-thing/"
+    },
     {
       "date": "2026-11-25",
       "title": "Toy Catalogue",
@@ -9923,13 +9951,6 @@
       "year": "1977",
       "rating": 4.5,
       "url": "https://letterboxd.com/goose060/film/mother-and-child-1977/"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Landscape",
-      "year": "1977",
-      "rating": 4,
-      "url": "https://letterboxd.com/goose060/film/landscape-1977/"
     }
   ]
 }
