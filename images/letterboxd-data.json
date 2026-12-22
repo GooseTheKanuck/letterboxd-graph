@@ -5,7 +5,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-21T03:37:31.121Z",
+  "generatedAt": "2026-12-22T05:09:20.362Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -17,8 +17,8 @@
     "maxCount": 14
   },
   "stats": {
-    "films": 94,
-    "daysActive": 63,
+    "films": 96,
+    "daysActive": 65,
     "streak": 2
   },
   "monthLabels": [
@@ -8682,10 +8682,17 @@
       "date": "2026-12-20",
       "week": 103,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Die Hard",
+          "year": "1988",
+          "rating": 4,
+          "url": "https://letterboxd.com/goose060/film/die-hard/"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/goose060/diary/films/for/2026/12/20/"
     },
@@ -8693,10 +8700,17 @@
       "date": "2026-12-21",
       "week": 103,
       "weekday": 1,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Die Hard",
+          "year": "1988",
+          "rating": 4,
+          "url": "https://letterboxd.com/goose060/film/die-hard/1/"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/goose060/diary/films/for/2026/12/21/"
     },
@@ -9879,9 +9893,51 @@
         }
       ],
       "url": "https://letterboxd.com/goose060/diary/films/for/2026/12/01/"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Die Hard",
+          "year": "1988",
+          "rating": 4,
+          "url": "https://letterboxd.com/goose060/film/die-hard/"
+        }
+      ],
+      "url": "https://letterboxd.com/goose060/diary/films/for/2026/12/20/"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Die Hard",
+          "year": "1988",
+          "rating": 4,
+          "url": "https://letterboxd.com/goose060/film/die-hard/1/"
+        }
+      ],
+      "url": "https://letterboxd.com/goose060/diary/films/for/2026/12/21/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-21",
+      "title": "Die Hard",
+      "year": "1988",
+      "rating": 4,
+      "url": "https://letterboxd.com/goose060/film/die-hard/1/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Die Hard",
+      "year": "1988",
+      "rating": 4,
+      "url": "https://letterboxd.com/goose060/film/die-hard/"
+    },
     {
       "date": "2026-12-01",
       "title": "The Thing",
@@ -9937,20 +9993,6 @@
       "year": "1979",
       "rating": 5,
       "url": "https://letterboxd.com/goose060/film/amusement-park-1979/"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Santa Claus Parade",
-      "year": "1976",
-      "rating": 5,
-      "url": "https://letterboxd.com/goose060/film/santa-claus-parade/"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Mother and Child",
-      "year": "1977",
-      "rating": 4.5,
-      "url": "https://letterboxd.com/goose060/film/mother-and-child-1977/"
     }
   ]
 }
